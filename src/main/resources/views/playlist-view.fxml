@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefHeight="200.0" prefWidth="200.0" styleClass="playlist" VBox.vgrow="ALWAYS"
+            stylesheets="@../styles/styles.css"
+            xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.carlos.musicplayer.controllers.PlaylistController"
+            fx:id="scrollpane">
+    <VBox fx:id="songsContainer" prefWidth="100.0">
+    </VBox>
+</ScrollPane>

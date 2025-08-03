@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox styleClass="player" stylesheets="@../styles/styles.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.carlos.musicplayer.controllers.PlayerController">
+    <ImageView fx:id="coverImage" fitHeight="180.0" fitWidth="180.0" pickOnBounds="true" preserveRatio="true" styleClass="cover">
+        <Image url="@../images/defaultCover.png" />
+    </ImageView>
+    <VBox prefWidth="100.0" styleClass="slider-container">
+        <Slider fx:id="timeSlider" />
+        <HBox prefWidth="200.0" styleClass="time">
+            <Label fx:id="currentTimeLbl" text="0:00" />
+            <Region prefWidth="200.0" HBox.hgrow="ALWAYS" />
+            <Label fx:id="fullTimeLbl" text="0:00" />
+        </HBox>
+    </VBox>
+    <HBox styleClass="controls">
+        <Button fx:id="repeatBtn" mnemonicParsing="false">
+            <graphic>
+                <FontAwesomeIconView glyphName="REPEAT" size="20" />
+            </graphic>
+        </Button>
+        <Button fx:id="previousBtn" mnemonicParsing="false">
+            <graphic>
+                <FontAwesomeIconView glyphName="STEP_BACKWARD" size="20" />
+            </graphic>
+        </Button>
+        <Button fx:id="playBtn" mnemonicParsing="false" styleClass="play-btn">
+            <graphic>
+                <FontAwesomeIconView glyphName="PLAY" size="24" />
+            </graphic>
+        </Button>
+        <Button fx:id="nextBtn" mnemonicParsing="false">
+            <graphic>
+                <FontAwesomeIconView glyphName="STEP_FORWARD" size="20" />
+            </graphic>
+        </Button>
+        <Button fx:id="shuffleBtn" mnemonicParsing="false">
+            <graphic>
+                <FontAwesomeIconView glyphName="RANDOM" size="20" />
+            </graphic>
+        </Button>
+    </HBox>
+</VBox>

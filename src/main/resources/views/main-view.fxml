@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefWidth="400.0" styleClass="container" stylesheets="@../styles/styles.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.carlos.musicplayer.controllers.MainController">
+    <HBox prefWidth="200.0" styleClass="header">
+        <Button fx:id="menuBtn" mnemonicParsing="false">
+            <graphic>
+                <FontAwesomeIconView glyphName="BARS" size="24" />
+            </graphic>
+        </Button>
+        <VBox HBox.hgrow="ALWAYS">
+            <Label styleClass="playing" text="PLAYING NOW" />
+            <Label fx:id="songTitleLbl" styleClass="song-name" text="Song name" />
+            <Label fx:id="artistLbl" styleClass="author" text="Artist" />
+        </VBox>
+        <Button fx:id="addSongBtn" mnemonicParsing="false">
+            <graphic>
+                <FontAwesomeIconView glyphName="PLUS_SQUARE" size="24" text="" />
+            </graphic>
+        </Button>
+    </HBox>
+
+    <fx:include source="player-view.fxml" />
+    <fx:include source="playlist-view.fxml" />
+</VBox>
